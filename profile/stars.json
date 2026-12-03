@@ -33,7 +33,7 @@
       "lang": "Go"
     },
     "cellar": {
-      "stars": 17,
+      "stars": 18,
       "lang": "Rust"
     },
     "jigger": {
@@ -51,19 +51,19 @@
   },
   "maintained": {
     "Baileys": {
-      "stars": 11808,
+      "stars": 11822,
       "lang": "JavaScript"
     },
     "whatsapp-web.js": {
-      "stars": 23007,
+      "stars": 23014,
       "lang": "JavaScript"
     },
     "whatsmeow": {
-      "stars": 8002,
+      "stars": 8010,
       "lang": "Go"
     },
     "whatsapp-rust": {
-      "stars": 1168,
+      "stars": 1177,
       "lang": "Rust"
     }
   }
