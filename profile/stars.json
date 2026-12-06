@@ -29,7 +29,7 @@
       "lang": "Python"
     },
     "hypermeow": {
-      "stars": 79,
+      "stars": 80,
       "lang": "Go"
     },
     "cellar": {
@@ -41,7 +41,7 @@
       "lang": "TypeScript"
     },
     "sentinel-tests": {
-      "stars": 2,
+      "stars": 5,
       "lang": "TypeScript"
     },
     "libsignal-protocol-go": {
@@ -51,19 +51,19 @@
   },
   "maintained": {
     "Baileys": {
-      "stars": 11858,
-      "lang": "JavaScript"
+      "stars": 11871,
+      "lang": "TypeScript"
     },
     "whatsapp-web.js": {
-      "stars": 23020,
+      "stars": 23023,
       "lang": "JavaScript"
     },
     "whatsmeow": {
-      "stars": 8022,
+      "stars": 8025,
       "lang": "Go"
     },
     "whatsapp-rust": {
-      "stars": 1180,
+      "stars": 1185,
       "lang": "Rust"
     }
   }
