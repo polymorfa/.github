@@ -29,7 +29,7 @@
       "lang": "Python"
     },
     "hypermeow": {
-      "stars": 80,
+      "stars": 81,
       "lang": "Go"
     },
     "cellar": {
@@ -51,19 +51,19 @@
   },
   "maintained": {
     "Baileys": {
-      "stars": 11944,
+      "stars": 11953,
       "lang": "TypeScript"
     },
     "whatsapp-web.js": {
-      "stars": 23050,
+      "stars": 23052,
       "lang": "JavaScript"
     },
     "whatsmeow": {
-      "stars": 8095,
+      "stars": 8100,
       "lang": "Go"
     },
     "whatsapp-rust": {
-      "stars": 1213,
+      "stars": 1218,
       "lang": "Rust"
     }
   }
