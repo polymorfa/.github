@@ -51,15 +51,15 @@
   },
   "maintained": {
     "Baileys": {
-      "stars": 12058,
+      "stars": 12066,
       "lang": "TypeScript"
     },
     "whatsapp-web.js": {
-      "stars": 23094,
+      "stars": 23100,
       "lang": "JavaScript"
     },
     "whatsmeow": {
-      "stars": 8176,
+      "stars": 8185,
       "lang": "Go"
     },
     "whatsapp-rust": {
